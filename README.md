@@ -29,7 +29,7 @@
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
 | Worker/headless AI generation | 0.0h | 0.0h | 0.0h | 28.9h |
 | Additive observed work | 0.0h | 0.0h | 0.8h | 163.2h |
-| Interactive sessions | 0 | 0 | 10 | 166 |
+| Interactive sessions | 1 | 1 | 11 | 167 |
 | Worker sessions | 0 | 0 | 1 | 60 |
 
 _Screen time from unavailable; collection status: unavailable._
@@ -40,7 +40,7 @@ _Periods are completed local calendar days ending at midnight; today is excluded
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 253 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 261 days of local assistant session history (not extrapolated)._
 
 ## AI Model Usage (last 30 days)
 
@@ -48,11 +48,12 @@ _AI session 365-day totals cover 253 days of local assistant session history (no
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | big-pickle | 85 | 3.1M | 58K | 3.4M | 0 | 52.0% | 5 | 0.4h |
 | tidepool-alpha-free | 23 | 354K | 2K | 3.0M | 0 | 89.6% | 2 | 0.1h |
+| auto | 1 | 24K | 3 | 0 | 0 | 0.0% | 1 | 0.0h |
 | beam-free | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | mimo-v2.6-flash-free | 1 | 44K | 110 | 512 | 0 | 1.1% | 1 | 0.0h |
-| **Total** | **110** | **3.5M** | **60K** | **6.4M** | **0** | **64.6%** | **7** | **0.6h** |
+| **Total** | **111** | **3.5M** | **60K** | **6.4M** | **0** | **64.4%** | **8** | **0.6h** |
 
-_10.0M total tokens processed. 64.6% cache hit rate._
+_10.0M total tokens processed. 64.4% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -91,6 +92,7 @@ _10.0M total tokens processed. 64.6% cache hit rate._
 | z-ai/glm-5.2 | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
 | 1.5-flash | 1 | 38K | 7 | 0 | 0 | 0.0% | 1 | 0.0h |
 | 2.0-flash | 1 | 13K | 7 | 0 | 0 | 0.0% | 1 | 0.0h |
+| auto | 1 | 24K | 3 | 0 | 0 | 0.0% | 1 | 0.0h |
 | beam-free | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | cerebras-llama-4-maverick-17b-128e-instruct | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | exo-free | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
@@ -103,7 +105,7 @@ _10.0M total tokens processed. 64.6% cache hit rate._
 | x-ai/grok-4.5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | x-preview-f-free | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | xiaomi/mimo-v2.5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **17,801** | **150.2M** | **4.4M** | **1,679.5M** | **2.0M** | **91.7%** | **115** | **85.5h** |
+| **Total** | **17,802** | **150.2M** | **4.4M** | **1,679.5M** | **2.0M** | **91.7%** | **116** | **85.5h** |
 
 _1,836.2M total tokens processed. 91.7% cache hit rate._
 <!-- STATS-END -->
@@ -158,7 +160,7 @@ _1,836.2M total tokens processed. 91.7% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-04 06:42 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-04 07:44 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
