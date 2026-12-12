@@ -29,7 +29,7 @@
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
 | Worker/headless AI generation | 0.0h | 0.0h | 0.0h | 85.7h |
 | Additive observed work | 0.0h | 0.0h | 0.9h | 245.7h |
-| Interactive sessions | 0 | 2 | 44 | 337 |
+| Interactive sessions | 0 | 1 | 44 | 337 |
 | Worker sessions | 0 | 0 | 0 | 1,249 |
 
 _Screen time from unavailable; collection status: unavailable._
@@ -185,7 +185,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-11 02:37 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-12 03:33 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
