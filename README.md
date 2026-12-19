@@ -24,12 +24,12 @@
 | --- | ---: | ---: | ---: | ---: |
 | Screen time (Mac) | unavailable | unavailable | unavailable | unavailable |
 | Input activity (Mac) | unavailable | unavailable | unavailable | unavailable |
-| Interactive human attention | 0.0h | 0.0h | 0.2h | 80.8h |
-| Interactive AI generation | 0.0h | 0.0h | 0.7h | 79.2h |
+| Interactive human attention | 0.0h | 0.0h | 0.0h | 80.8h |
+| Interactive AI generation | 0.0h | 0.0h | 0.5h | 79.2h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
 | Worker/headless AI generation | 0.0h | 0.0h | 0.0h | 85.7h |
-| Additive observed work | 0.0h | 0.0h | 0.9h | 245.7h |
-| Interactive sessions | 0 | 0 | 44 | 337 |
+| Additive observed work | 0.0h | 0.0h | 0.5h | 245.7h |
+| Interactive sessions | 0 | 0 | 42 | 337 |
 | Worker sessions | 0 | 0 | 0 | 1,249 |
 
 _Screen time from unavailable; collection status: unavailable._
@@ -185,7 +185,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-19 01:25 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-19 07:54 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
