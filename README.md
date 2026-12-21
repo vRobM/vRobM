@@ -29,7 +29,7 @@
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
 | Worker/headless AI generation | 0.0h | 0.0h | 0.0h | 85.7h |
 | Additive observed work | 0.0h | 0.0h | 0.5h | 245.7h |
-| Interactive sessions | 0 | 0 | 42 | 337 |
+| Interactive sessions | 2 | 2 | 44 | 339 |
 | Worker sessions | 0 | 0 | 0 | 1,249 |
 
 _Screen time from unavailable; collection status: unavailable._
@@ -40,7 +40,7 @@ _Periods are completed local calendar days ending at midnight; today is excluded
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 261 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 277 days of local assistant session history (not extrapolated)._
 
 _Assistant session sources: Hermes, OpenCode, OpenCode 2._
 
@@ -184,7 +184,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-21 04:35 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-21 16:20 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
