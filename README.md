@@ -49,12 +49,12 @@ _Assistant session sources: Hermes, OpenCode, OpenCode 2._
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | big-pickle | 63 | 3.0M | 56K | 2.7M | 0 | 47.4% | 4 | 0.4h |
-| tidepool-alpha-free | 23 | 354K | 2K | 3.0M | 0 | 89.6% | 2 | 0.1h |
 | auto | 1 | 24K | 3 | 0 | 0 | 0.0% | 1 | 0.0h |
 | beam-free | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **88** | **3.4M** | **58K** | **5.8M** | **0** | **62.7%** | **7** | **0.5h** |
+| tidepool-alpha-free | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
+| **Total** | **66** | **3.1M** | **56K** | **2.7M** | **0** | **47.2%** | **6** | **0.4h** |
 
-_9.3M total tokens processed. 62.7% cache hit rate._
+_5.9M total tokens processed. 47.2% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -127,9 +127,9 @@ _3,433.9M total tokens processed. 88.5% cache hit rate._
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 88 | 9.3M | 23,237 | 2,669.1M | 301 |
+| OpenCode | 66 | 5.9M | 23,237 | 2,669.1M | 301 |
 | Hermes | 0 | 0 | 10,830 | 764.8M | 1,178 |
-| **Total** | **88** | **9.3M** | **34,067** | **3,433.9M** | **1,479** |
+| **Total** | **66** | **5.9M** | **34,067** | **3,433.9M** | **1,479** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -184,7 +184,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-21 00:40 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-21 04:35 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
