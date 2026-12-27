@@ -48,13 +48,10 @@ _Assistant session sources: Hermes, OpenCode, OpenCode 2._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| big-pickle | 63 | 3.0M | 56K | 2.7M | 0 | 47.4% | 4 | 0.4h |
 | auto | 1 | 24K | 3 | 0 | 0 | 0.0% | 1 | 0.0h |
-| beam-free | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| tidepool-alpha-free | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **66** | **3.1M** | **56K** | **2.7M** | **0** | **47.2%** | **6** | **0.4h** |
+| **Total** | **1** | **24K** | **3** | **0** | **0** | **0%** | **1** | **0.0h** |
 
-_5.9M total tokens processed. 47.2% cache hit rate._
+_24K total tokens processed. 0% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -127,9 +124,9 @@ _3,433.9M total tokens processed. 88.5% cache hit rate._
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 66 | 5.9M | 23,237 | 2,669.1M | 301 |
+| OpenCode | 1 | 24K | 23,237 | 2,669.1M | 301 |
 | Hermes | 0 | 0 | 10,830 | 764.8M | 1,178 |
-| **Total** | **66** | **5.9M** | **34,067** | **3,433.9M** | **1,479** |
+| **Total** | **1** | **24K** | **34,067** | **3,433.9M** | **1,479** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -184,7 +181,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-26 15:07 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-27 02:04 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
